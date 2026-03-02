@@ -1,0 +1,7 @@
+node_modules
+dist
+hostelops.db
+.env
+.git
+Dockerfile
+.dockerignore

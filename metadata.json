@@ -1,0 +1,5 @@
+{
+  "name": "HostelOps: Smart Hostel Management",
+  "description": "A containerized full-stack complaint and maintenance management system for hostels, featuring student and admin modules.",
+  "requestFramePermissions": []
+}
