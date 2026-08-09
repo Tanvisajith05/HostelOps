@@ -22,10 +22,11 @@ The HostelOps system is a full-stack containerized application designed for prod
 
 ## 2. Nginx Configuration Explanation
 In this deployment, Nginx acts as the **Reverse Proxy**.
-- **Public Access**: Users connect via standard HTTP ports.
+- **File**: `nginx.conf`
+- **Public Access**: Users connect via standard HTTP Port 80.
 - **Routing**: Nginx receives requests and forwards them to the application running on port 3000.
 - **Security**: It hides the internal application structure and can handle SSL termination (if configured).
-- **Request Flow**: `Client -> Nginx (Port 80/3000) -> Express Server (Port 3000) -> SQLite`.
+- **Request Flow**: `Client -> Nginx (Port 80) -> Express Server (Port 3000) -> SQLite`.
 
 ## 3. Dockerfile & Containerization
 The application is containerized to ensure "Run Anywhere" consistency.
